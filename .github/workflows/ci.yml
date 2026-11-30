@@ -1,0 +1,16 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  e2e:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build CI image (oracle + toolchain)
+        run: docker build -f docker/connect-gateway-ci.Dockerfile -t connect-gateway-ci .
+      - name: Run e2e suite (connect-go Eliza oracle)
+        run: docker run --rm connect-gateway-ci
+      - name: Build runtime image
+        run: docker build -f docker/connect-gateway.Dockerfile -t connect-gateway . 

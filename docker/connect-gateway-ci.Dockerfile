@@ -5,7 +5,7 @@
 #   docker run --rm connect-gateway-ci
 FROM rust:1-bookworm
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates procps && rm -rf /var/lib/apt/lists/*
-RUN curl -fsSL https://go.dev/dl/go1.24.5.linux-$(dpkg --print-architecture | sed 's/amd64/amd64/;s/arm64/arm64/').tar.gz -o /tmp/go.tgz && tar -C /usr/local -xzf /tmp/go.tgz && rm /tmp/go.tgz
+RUN curl -fsSL https://go.dev/dl/go1.26.0.linux-$(dpkg --print-architecture | sed 's/amd64/amd64/;s/arm64/arm64/').tar.gz -o /tmp/go.tgz && tar -C /usr/local -xzf /tmp/go.tgz && rm /tmp/go.tgz
 ENV PATH=$PATH:/usr/local/go/bin
 WORKDIR /src
 COPY Cargo.toml ./Cargo.toml

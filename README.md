@@ -12,6 +12,11 @@ This repository is a generated export (version v0.51.0);
 the gateway sources live in `apps/connect-gateway/` in the
 source repo; this export carries the gateway crate at its root.
 
+
+## Support
+
+If this project saves you time, Bitcoin tips help keep it maintained — gratefully accepted at [bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln](bitcoin:bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln).
+
 ## Run
 
 ```sh
@@ -30,7 +35,3 @@ That builds the connect-go Eliza oracle fixture in-image
 and runs the binary e2e (unary + error mapping, server-
 streaming, conversational bidi) against it. GitHub Actions
 runs the same image on every push.
-
-## Support
-
-If this project saves you time, Bitcoin tips help keep it maintained — gratefully accepted at [bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln](bitcoin:bc1qxmuahw98un4e5j84we4yptxncsy83c4pcx3dln).

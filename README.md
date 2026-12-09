@@ -8,7 +8,7 @@ transports/shims to talk through it, or `dc-connect` for
 the protocol implementation in-process. Decision guide:
 [CONNECT.md](CONNECT.md) ("Which Connect package do I need?").
 
-This repository is a generated export (version v0.51.0);
+This repository is a generated export (version v0.52.0);
 the gateway sources live in `apps/connect-gateway/` in the
 source repo; this export carries the gateway crate at its root.
 
